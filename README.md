@@ -1,0 +1,2 @@
+# Junior-
+RAINNY SEASON IS HERE HURY FOR  KEPHIS CERTIFIED POTATOES SEEDS 90kgs-sh3000 50kgs-sh1800 Contact us via ☎️ 0755733923/0798167324 We offer delivery services 🚚🚚
